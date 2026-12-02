@@ -1,9 +1,9 @@
 Integrantes
-| Nome | GitHub |
+| Nome | GitHub | Função
 
 Ryan Filipe de Oliveira | Ryan7Filipe
 
-Ricardo Ferreira | ferreirascdb
+Ricardo Ferreira | ferreirascdb | Lider técnico / apoio DBA
 
 Emerson José Souza Vieira | emersonjosedev
 
